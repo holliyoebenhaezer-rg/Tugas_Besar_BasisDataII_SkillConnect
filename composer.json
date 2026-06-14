@@ -1,0 +1,13 @@
+{
+    "name": "user/skillconnect-mongodb",
+    "description": "SkillConnect MongoDB Project",
+    "authors": [
+        {
+            "name": "HOLLIYO EBEN HAEZER THONAK",
+            "email": "holliyoebenhaezer@gmail.com"
+        }
+    ],
+    "require": {
+        "mongodb/mongodb": "^2.3"
+    }
+}
